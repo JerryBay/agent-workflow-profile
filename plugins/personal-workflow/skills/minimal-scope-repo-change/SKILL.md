@@ -51,6 +51,8 @@ Once the proposal is confirmed, implement within it without repeatedly requestin
 
 Choose the required levels before implementation. Run only the levels relevant to the request, but do not imply that a lower level proves a higher one.
 
+Base important expected results on agreed requirements, existing contracts, real input/output examples, or an independent calculation. Tests generated from the implementation's current branches or helpers can share its mistakes; they are not independent evidence of the intended behavior. For example, a save/reopen round trip can preserve the same incorrect default, so compare the resulting behavior with the agreed contract as well. This does not require new tests for every edit.
+
 | Level | Evidence |
 | --- | --- |
 | Inspection | Current diff, call path, ownership, or configuration is understood |
@@ -60,10 +62,14 @@ Choose the required levels before implementation. Run only the levels relevant t
 | Visible result | UI state, rendering, output, or user-visible behavior matches the acceptance criteria |
 | Persistence | Reopen, restart, replay, or a fresh shell/session preserves the intended state |
 
+For complex changes, include one focused challenge in the existing final review: identify the weakest consequential assumption and a plausible input, state, or failure that could invalidate it, and compare the delivered behavior with the agreed requirements for material omissions. Use an existing test, independent example, code trace, or the smallest relevant runtime check to resolve it where practical. Report any remaining uncertainty. Do not manufacture unlikely cases, start an extra approval stage, or repeat this review without new evidence.
+
 ## Completion Reporting
 
 Separate implemented, verified, and unverified work. If the full acceptance path is blocked by existing workspace issues, run the narrow viable command and state the exact limitation.
 
-Explain the problem, the key implementation choice and its reason, the resulting behavior change, and the supporting verification. For complex changes, point to a few code entrypoints that help a reviewer follow the logic. Keep simple changes to one or two sentences when sufficient.
+Explain the problem, the key implementation choice and its reason, the resulting behavior change, and the supporting verification. For complex changes, summarize the consequential decisions from the existing record, distinguishing user-confirmed choices, inherited contracts, and choices made within authorized implementation scope; state remaining assumptions and point to a few code entrypoints that help a reviewer follow the logic. Do not treat this handoff as retrospective approval for a material unconfirmed choice.
+
+Tie each material verification claim to the behavior it establishes, a concrete result or artifact, and relevant limits. A passing command alone does not establish every acceptance criterion. Make the important evidence accessible through a concise result excerpt or file reference, rather than relying on the user seeing tool output. Keep simple changes to one or two sentences when sufficient.
 
 Apply these checks within the confirmed implementation and final-diff review. Preserve the low-risk fast path; the technical confirmation gate does not require long plans, extra review stages, or broad test runs for routine changes.

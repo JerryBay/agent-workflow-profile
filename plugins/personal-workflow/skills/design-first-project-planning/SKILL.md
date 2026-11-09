@@ -34,8 +34,10 @@ Keep the proposal proportional and omit inapplicable details. Make these points 
 2. **Implementation:** proposed module ownership, entrypoints and execution flow, interfaces, and relevant data/state/lifetimes.
 3. **Boundaries and compatibility:** applicable failure, empty/invalid input, ordering, cancellation/cleanup, save/reload, and legacy behavior. State the intended result at important boundaries; do not leave it for coding to decide.
 4. **Choices and costs:** materially different viable approaches, the recommendation, and effects on performance, dependencies, representation, or the user's workflow.
-5. **Acceptance:** focused checks and any required runtime, visual, or persistence validation, including evidence that cannot yet be obtained.
+5. **Acceptance:** focused checks and any required runtime, visual, or persistence validation, including evidence that cannot yet be obtained. Establish important expected results from the agreed behavior or an existing contract so later tests have a basis independent of the proposed implementation.
 6. **Decision list:** confirmed choices and numbered open choices, each with its current assumption, recommended default, and material impact so the user can annotate them together.
+
+For a complex design, use a representative example to walk through the input, key steps, expected output, and relevant failure behavior. Connect material alternatives to how that example would behave or what it would cost the user. Use this to make the existing proposal understandable; do not add a separate approval stage or require the user to repeat the explanation as a comprehension test.
 
 Before confirmation, use read-only investigation and proposal documentation. Do not write implementation code, tests that commit to an unconfirmed design, scaffolding, or configuration changes that enact it, and do not delegate that work. Preserve already-confirmed decisions; a clear approval of the presented proposal is sufficient to proceed within it.
 
@@ -46,6 +48,8 @@ Before confirmation, use read-only investigation and proposal documentation. Do 
 - **Open**: unresolved questions that can change scope, ownership, or behavior.
 - **Evidence**: code, logs, screenshots, docs, or runtime facts supporting a decision.
 - **Next validation**: the next concrete check required before implementation or acceptance.
+
+For consequential adopted choices, record whether they come from explicit user confirmation, an evidenced existing contract, or agent judgment within the authorized scope, along with the reason and remaining assumptions. The latter two are not user-confirmed intent. Reuse this record for the final handoff instead of creating a second decision document; a material new choice still follows the confirmation gate above.
 
 ## Output Shape
 
