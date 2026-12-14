@@ -1,4 +1,4 @@
 interface:
   display_name: "Design-First Project Planning"
-  short_description: "Confirm technical choices and boundaries before coding."
-  default_prompt: "Use $design-first-project-planning to present this feature's technical proposal, group open decisions for annotation, and wait for confirmation before implementation."
+  short_description: "Plan the change and identify decisions that need input."
+  default_prompt: "Use $design-first-project-planning to propose a design, show how to verify it, and group unresolved choices for review."

@@ -1,4 +1,4 @@
 interface:
   display_name: "Local Repo Orientation"
-  short_description: "Reconstruct an unfamiliar checkout from local evidence."
-  default_prompt: "Use $local-repo-orientation to reconstruct this checkout from current local evidence, including entrypoints, baseline, unverified behavior, and the next task."
+  short_description: "Find build and launch paths in an unfamiliar checkout."
+  default_prompt: "Use $local-repo-orientation to identify how to build and run this checkout and flag any unverified steps."

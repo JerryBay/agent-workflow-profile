@@ -231,8 +231,14 @@ if (Test-Path -LiteralPath $validatorPath) {
             $codexAgentsHash = (Get-FileHash -LiteralPath $testCodexAgents).Hash
 
             $fakePiLog = Join-Path $piInstall "pi-command.log"
-            $fakePiCommand = Join-Path $piInstall "pi.cmd"
-            $fakePiScript = "@echo off`r`necho %* > `"$fakePiLog`"`r`nexit /b 0"
+            $fakePiCommand = Join-Path $piInstall "pi.ps1"
+            # The installer reads back the package registration after invoking Pi.
+            $fakePiScript = @'
+$homeDir = Join-Path $PSScriptRoot '.pi-agent'
+if ($env:PI_CODING_AGENT_DIR -ne $homeDir) { throw 'Unexpected Pi test home' }
+Set-Content -LiteralPath (Join-Path $PSScriptRoot 'pi-command.log') -Value ($args -join ' ') -Encoding UTF8
+@{ packages = @($args[1]) } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $homeDir 'settings.json') -Encoding UTF8
+'@
             Set-Content -LiteralPath $fakePiCommand -Value $fakePiScript -Encoding ASCII
 
             $env:PI_CODING_AGENT_DIR = $testPiAgentDir

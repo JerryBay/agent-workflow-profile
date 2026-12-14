@@ -1,4 +1,4 @@
 interface:
   display_name: "Architecture-Aware Development"
-  short_description: "Balance architecture, data, and performance."
-  default_prompt: "Use $architecture-aware-development to examine ownership, data, lifetimes, and performance, obtain confirmation of material technical choices, then implement within the agreed design."
+  short_description: "Compare ownership, lifetime, and performance tradeoffs."
+  default_prompt: "Use $architecture-aware-development to compare these designs against the current ownership, resource lifetimes, and workload."

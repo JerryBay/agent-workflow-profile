@@ -1,34 +1,14 @@
 ---
 name: local-repo-orientation
-description: Use when opening an unfamiliar checkout, switching computers or branches, resuming a repository after time away, or asking how the current project builds, runs, debugs, and what remains unverified.
+description: Use when establishing how to build, launch, or debug an unfamiliar checkout, or when a machine or branch change leaves the current baseline uncertain.
 ---
 
-# Local Repo Orientation
+# Local repo orientation
 
-## Core Rule
+Use current checkout evidence to answer the specific setup question. Keep orientation read-only unless the user asks to persist findings.
 
-Reconstruct the current checkout from local evidence. Do not carry machine paths, branch state, or completion claims across repositories without verification.
+- Identify the relevant repository instructions, working tree state, and authoritative build or launch definitions. Check submodule revisions if they own the target.
+- Trace only the required entrypoints, such as the solution, build target, test command, startup arguments, executable, working directory, runtime resources, or debugger.
+- Distinguish documented commands from commands actually run and machine-local values from portable project facts. Report the baseline and any unknown that affects the next step.
 
-## Workflow
-
-1. Keep orientation read-only unless the user explicitly asks to persist findings.
-2. Inspect repository instructions, authoritative project docs, git status, and the smallest relevant directory map.
-3. State the current goal, implemented baseline, unverified validation, and immediate next task.
-4. Identify concrete entrypoints: solution/project, executable, working directory, startup arguments, build/test commands, runtime root, resource root, and debugger path when present.
-5. Mark unavailable facts as unknown instead of filling them from memory or another computer.
-6. Separate portable project facts from machine-local values.
-
-## Project Entry Card
-
-When the user asks to preserve the orientation, use `assets/project-entry-card.md`. Populate only verified fields and keep unknown entries explicit.
-
-Do not create the card automatically. Store machine-specific values in a repo-approved local file or ignore mechanism unless the project owners explicitly want them committed.
-
-## Common Mistakes
-
-| Mistake | Correction |
-| --- | --- |
-| Reusing an old drive path or launch command | Recheck the current checkout and machine |
-| Treating implemented UI or code as live-validated behavior | Report implemented, verified, and unverified states separately |
-| Dumping the repository tree | Report only the paths that establish ownership, entrypoints, and the next action |
-| Writing local values during a read-only orientation | Report first; persist only after explicit approval |
+If asked to save an entry card, use [the entry card template](assets/project-entry-card.md). Keep machine-specific values in a project-approved local or ignored location unless the user explicitly requests sharing them.

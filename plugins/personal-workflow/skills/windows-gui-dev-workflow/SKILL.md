@@ -1,6 +1,6 @@
 ---
 name: windows-gui-dev-workflow
-description: Use when the user asks about Windows development GUI tools such as Visual Studio, Fork, P4V, Unity Editor, RenderDoc, Docker Desktop, debugger panels, screenshots, workspace recovery, submodule status, startup projects, or symbol/module views.
+description: Use when the user needs Windows developer tool navigation or help interpreting a visible panel in Visual Studio, Fork, P4V, Unity, RenderDoc, or Docker Desktop.
 ---
 
 # Windows GUI Dev Workflow
@@ -29,7 +29,7 @@ When the task is about a GUI tool, answer in terms of the visible panel and exac
 ## Docker Desktop And WSL
 
 - Check Linux containers mode, WSL2 backend, distro integration, and `.wslconfig` resource settings.
-- Use `wsl --shutdown` after WSL config changes.
+- Explain when a WSL restart is needed. Check for running workloads and obtain authorization before interrupting them.
 
 ## Unity Editor
 
