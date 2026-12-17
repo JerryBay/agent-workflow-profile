@@ -34,4 +34,10 @@ Select the checks that establish the requested result. There is no required sequ
 
 A round trip can preserve the same incorrect default. For consequential changes, challenge the weakest assumption with a discriminating example and check for omitted requirements.
 
-Report the key change, evidence, and remaining uncertainty. Explain retained compatibility paths and distinguish user decisions from inherited contracts or implementation choices when relevant. If full validation is blocked, run the narrow viable check and state its limits.
+If full validation is blocked, run the narrow viable check and state any limit that affects acceptance.
+
+## Handoff
+
+For routine changes, one or two sentences on the result and any meaningful check usually suffice. When it matters for review, explain why a compatibility path remains and which choices came from the user, existing contracts, or your own judgment.
+
+For bug fixes, describe how to reproduce the issue and what should happen after the fix. Keep suggested tests distinct from observed results.

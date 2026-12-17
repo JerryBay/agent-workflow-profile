@@ -10,30 +10,21 @@ workflow_version: 1
 - Goal:
 - Current phase:
 
-## Implemented Baseline
+## Current Behavior
 
-- Implemented:
-- Verified:
-- Unverified:
+<!-- Describe what works now. Mention evidence or limits that affect the next decision. Omit unused sections. -->
 
 ## Milestones
 
-| Milestone | Delivery | Validation | Completion condition |
-| --- | --- | --- | --- |
-|  | Planned | Unverified |  |
+<!-- Give the current milestone and its completion condition, or link to the roadmap. -->
 
 ## Decisions and Constraints
 
-- Confirmed:
-- Open:
-- Known limitations:
+<!-- Keep decisions that still apply, why they matter, and any outstanding choices. -->
 
 ## Entry Points and Evidence
 
-- Authoritative design:
-- Architecture or module documentation:
-- Build and test entrypoints:
-- Validation evidence:
+<!-- Link relevant design, build, test, or acceptance records. -->
 
 ## Next Work
 

@@ -48,8 +48,8 @@ Current task authorization remains controlling:
 3. Update only facts affected by the current task. Report unrelated stale areas instead of broadening the edit.
 4. Preserve user and other-agent changes. Prefer local, mergeable edits; stop and report when content ownership or a safe merge is unclear.
 5. Keep machine paths, credentials, account data, temporary endpoints, and local debugger state out of shared memory.
-6. Separate implemented, verified, and unverified claims. Record the scope and evidence for verification.
-7. Keep the entry concise. Link durable detail instead of turning it into a chronological work log.
+6. Describe current behavior and any limit that changes what the next reader can rely on. Link supporting evidence where needed.
+7. Update durable facts and decisions in place. Omit task history, repeated status labels, and empty sections. Preserve required project formats.
 
 ## Relationship to Other Workflows
 
@@ -59,11 +59,5 @@ Do not rewrite unconfirmed design content, architecture decisions, repository in
 
 ## Completion
 
-Report:
-
-- memory files created or updated;
-- durable facts changed;
-- evidence supporting status and validation claims;
-- stale or conflicting information left unchanged;
-- relevant behavior that remains unverified.
+Briefly say what changed and link the entry. Mention unresolved gaps or conflicting evidence when they affect the next decision.
 

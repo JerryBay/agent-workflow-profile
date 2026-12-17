@@ -18,7 +18,7 @@ Move substantial roadmaps, decisions, validation histories, and module descripti
 
 ## Independent Status Dimensions
 
-Do not collapse these dimensions into one status:
+Use these distinctions to assess claims. In ordinary prose, state the relevant facts together. Keep separate fields when the project requires them.
 
 | Dimension | Values | Meaning |
 | --- | --- | --- |
@@ -45,14 +45,7 @@ Describe a conflict instead of changing higher-priority project behavior merely 
 
 ## Validation Records
 
-A verification claim should identify enough scope to prevent overgeneralization:
-
-- behavior or target verified;
-- command or acceptance path;
-- relevant environment or configuration;
-- result;
-- date when staleness matters;
-- remaining unverified environments or behaviors.
+Give the result and enough context to understand its scope. For example, "The editor retained 50% opacity after reopening the file. Client playback still needs checking before release." Link detailed test records when the command, environment, or date matters for reproduction.
 
 Do not treat inspection, compilation, focused tests, runtime behavior, visible results, and persistence as interchangeable evidence levels.
 

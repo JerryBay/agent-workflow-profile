@@ -15,4 +15,4 @@ Trace a representative operation from entry to completion. Identify the owner of
 - Compare changes in representation with preserving existing data and authoring steps. Expose added dependencies, conversions, and compatibility costs before committing to them.
 - For a plausible hot path, identify the relevant cost, such as repeated work, allocation, I/O, or synchronization. Measure representative behavior before claiming a gain.
 
-Explain the consequential choice using the observed constraint and the effect on callers. Bring unresolved tradeoffs to the user's existing design discussion. A design review alone does not authorize implementation.
+Explain the choice through the constraint and its effect on callers. Include data structures, lifetimes, or performance details only when they help the reader understand that choice or its consequences. Bring unresolved tradeoffs to the user's existing design discussion. A design review alone does not authorize implementation.

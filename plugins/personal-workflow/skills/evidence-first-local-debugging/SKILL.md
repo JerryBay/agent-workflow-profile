@@ -15,7 +15,7 @@ Start at the observed symptom and follow the relevant path. Inspect only the evi
 - For a missing asset or value, trace the resolved input through loading and post-processing. For a value lost on reopen, compare the stored value, its first read, and later overrides.
 - For competing causes, pick a check that distinguishes them. Historical incidents suggest hypotheses. Prefer evidence from the affected run and account for different builds or inputs.
 
-Report the finding with the decisive anchor, such as a function, stack frame, observed value, or log entry. If the evidence runs out, identify the missing observation and what it would distinguish.
+Explain the symptom and cause in plain language, tying the conclusion to the decisive observation. For example, "The file contains 50%, but the loader resets it to 100% on reopen." Skip the investigation diary. If the cause is uncertain, say so and name the check that would distinguish the remaining explanations.
 
 ## Repository-wide counts
 

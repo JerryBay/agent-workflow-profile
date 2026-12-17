@@ -19,6 +19,8 @@ For example, restoring an exporter to a documented format can proceed with a foc
 - Describe how to verify the result against a requirement or independent example. Call out a runtime, visual, or reload check when it matters.
 - Present related unresolved points together as a concise numbered review list. Give the assumption, recommended default, and impact for each. Ask a single blocking question separately only if its answer determines the remaining options.
 
-Keep short proposals in chat. Use the project's existing design location when a document is requested or warranted and writing is authorized. For longer work, reuse one decision record as needed. **Confirmed**, **Rejected**, **Open**, **Evidence**, and **Next validation** can help distinguish the user's choices from existing contracts and implementation judgment.
+Keep short proposals in chat. When a document is warranted and authorized, use the project's existing design location. Update the current proposal in place. Keep confirmed decisions, their rationale, important boundaries, and open choices. Distinguish user decisions from existing contracts and implementation judgment.
+
+Omit the discussion history. Keep a rejected alternative only when it explains a tradeoff that still matters. Include the evidence or next validation step where it helps resolve a choice.
 
 While awaiting a decision, limit dependent work to investigation and authorized proposal drafting. Silence or a partial reply leaves other choices open. For requested implementation, approval of the proposed defaults is sufficient. Revisit only decisions affected by new evidence and continue independent approved work.

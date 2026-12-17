@@ -25,12 +25,9 @@
 - Runtime validation:
 - Visible acceptance path:
 
-## Validation State
+## Current Baseline
 
-- Implemented baseline:
-- Verified:
-- Unverified:
-- Known blockers:
+<!-- Describe what runs here and any blocker that affects the next task. Distinguish commands tried from documented instructions. -->
 
 ## Next Task
 
